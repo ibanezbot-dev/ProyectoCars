@@ -212,9 +212,3 @@ java -cp target/classes app.Main --demo
 ```bash
 mvn clean test
 ```
-
-### Generar documentación Javadoc
-```bash
-javadoc -d target/site/apidocs -sourcepath src/main/java -subpackages app:karts:rentas:usuarios -encoding UTF-8 -charset UTF-8 -Xdoclint:all
-```
-La documentación generada se guarda en `target/site/apidocs/index.html`.
