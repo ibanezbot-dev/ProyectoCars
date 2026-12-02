@@ -45,7 +45,6 @@ Sistema en Java para la gestión de renta de go karts, clientes (socios y visita
 ProyectoCars/
 ├── pom.xml
 ├── README.md
-├── Sesión 1.md
 ├── DiagramasProyectoFinalDyPOO-DiagramaDeClases.png
 ├── DiagramasProyectoFinalDyPOO-DiagramaDePaquetes.png
 └── src/
