@@ -5,7 +5,7 @@ import java.util.ArrayList;
  * Implementacion en memoria de {@code RepositorioClientes} cuyo constructor
  * tiene visibilidad restringida al paquete {@code usuarios}.
  *
- * @author ibane
+ * @author @ibanez
  */
 public class RepositorioClientesMemoria implements RepositorioClientes {
     private final List<Cliente> clientes;

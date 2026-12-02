@@ -14,7 +14,7 @@ import static org.junit.Assert.assertTrue;
 /**
  * Pruebas unitarias de {@link RepositorioClientesMemoria}.
  *
- * @author marcial
+ * @author @ibanez
  */
 public class RepositorioClientesMemoriaTest {
 

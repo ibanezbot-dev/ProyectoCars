@@ -13,7 +13,7 @@ import static org.junit.Assert.assertThrows;
 /**
  * Pruebas unitarias del registro de usuarios y de su repositorio.
  *
- * @author marcial
+ * @author @ibanez
  */
 public class RegistroUsuariosTest {
 

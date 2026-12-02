@@ -13,7 +13,7 @@ import static org.junit.Assert.assertThrows;
 /**
  * Pruebas unitarias de la administracion de la flota de karts.
  *
- * @author marcial
+ * @author @german
  */
 public class FlotaKartsTest {
 

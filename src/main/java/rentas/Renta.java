@@ -9,7 +9,7 @@ import usuarios.Cliente;
  * propios objetos {@link DetalleRenta} y delega el calculo de descuento
  * al polimorfismo de {@link Cliente}.
  *
- * @author ibane
+ * @author @eliasib
  */
 public class Renta {
     

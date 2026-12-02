@@ -5,7 +5,7 @@ import karts.KartRentable;
  * de una renta. Su constructor es de acceso de paquete para garantizar la
  * composicion con {@link Renta}.
  * 
- * @author ibane
+ * @author @eliasib
  */
 public class DetalleRenta {
     

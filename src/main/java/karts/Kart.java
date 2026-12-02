@@ -4,7 +4,7 @@ package karts;
  * Clase base abstracta que centraliza el numero identificador y el control
  * de disponibilidad de todos los tipos de go karts.
  *
- * @author ibane
+ * @author @german
  */
 public abstract class Kart implements KartRentable {
 

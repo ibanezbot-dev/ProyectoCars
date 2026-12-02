@@ -6,7 +6,7 @@ import usuarios.Cliente;
  * Genera la representacion textual del comprobante de una renta sin realizar
  * impresiones directas en consola.
  * 
- * @author ibane
+ * @author @eliasib
  */
 public class Recibo {
 

@@ -4,7 +4,7 @@ import java.util.List;
 /**
  * Gestiona el alta y consulta de clientes del sistema de renta de go karts.
  *
- * @author ibane
+ * @author @ibanez
  */
 public class RegistroUsuarios {
     

@@ -10,7 +10,7 @@ import static org.junit.Assert.assertThrows;
 /**
  * Pruebas unitarias de socios y visitantes.
  *
- * @author marcial
+ * @author @ibanez
  */
 public class UsuarioTest {
 

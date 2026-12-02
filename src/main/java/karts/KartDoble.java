@@ -3,7 +3,7 @@ package karts;
 /**
  * Representa un go kart de tipo doble con tarifa fija de $400 por hora.
  *
- * @author ibane
+ * @author @german
  */
 public class KartDoble extends Kart {
 

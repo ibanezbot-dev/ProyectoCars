@@ -3,7 +3,7 @@ package usuarios;
  * Representa a un cliente visitante sin membresia.
  * Puede rentar hasta 1 hora por kart y no recibe descuento.
  * 
- * @author ibane
+ * @author @ibanez
  */
 public class Visitante extends Usuario {
     

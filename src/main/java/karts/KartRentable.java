@@ -3,7 +3,7 @@ package karts;
  * Contrato publico para los go karts que pueden ser consultados y rentados
  * desde otros paquetes del sistema.
  * 
- * @author ibane 
+ * @author @german
  */
 public interface KartRentable {
     

@@ -22,7 +22,7 @@ import static org.junit.Assert.assertTrue;
 /**
  * Pruebas unitarias de la creacion y finalizacion de rentas.
  *
- * @author marcial
+ * @author @eliasib
  */
 public class GestorRentasTest {
 

@@ -2,7 +2,7 @@ package usuarios;
 /**
  * Contrato publico para los clientes que pueden realizar rentas de go karts.
  * 
- * @author ibane
+ * @author @ibanez
  */
 public interface Cliente {
     

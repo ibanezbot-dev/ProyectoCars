@@ -10,7 +10,7 @@ import usuarios.Cliente;
  * Coordina la creacion, validacion, finalizacion y conteo historico de las
  * rentas de go karts.
  * 
- * @author ibane
+ * @author @eliasib
  */
 public class GestorRentas {
     

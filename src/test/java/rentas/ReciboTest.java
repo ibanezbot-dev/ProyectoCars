@@ -17,7 +17,7 @@ import static org.junit.Assert.assertTrue;
 /**
  * Pruebas unitarias de la generacion de recibos.
  *
- * @author marcial
+ * @author @eliasib
  */
 public class ReciboTest {
 

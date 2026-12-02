@@ -3,7 +3,7 @@ package usuarios;
  * Representa a un cliente con membresia de socio.
  * Puede rentar hasta 2 horas por kart y recibe un 10 % de descuento.
  *
- * @author ibane
+ * @author @ibanez
  */
 public class Socio extends Usuario {
     

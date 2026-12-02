@@ -5,7 +5,7 @@ import java.util.List;
  * de clientes registrados. Permite sustituir la persistencia por un doble
  * de prueba en pruebas unitarias.
  * 
- * @author ibane
+ * @author @ibanez
  */
 interface RepositorioClientes {
     

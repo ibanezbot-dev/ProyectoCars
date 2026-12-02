@@ -12,7 +12,7 @@ import static org.junit.Assert.assertTrue;
 /**
  * Pruebas unitarias de las tarifas, tipos y estados de los karts.
  *
- * @author marcial
+ * @author @german
  */
 public class KartTest {
 

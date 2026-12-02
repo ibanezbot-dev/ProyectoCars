@@ -3,7 +3,7 @@ package usuarios;
  * Clase base abstracta que centraliza los datos y validaciones comunes
  * de los usuarios del sistema de renta de go karts.
  * 
- * @author ibane
+ * @author @ibanez
  */
 public abstract class Usuario implements Cliente {
     

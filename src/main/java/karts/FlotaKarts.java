@@ -5,7 +5,7 @@ import java.util.List;
  * Administra la coleccion de karts registrados en el establecimiento,
  * garantizando numeros unicos y copias defensivas en las consultas.
  * 
- * @author ibane
+ * @author @german
  */
 public class FlotaKarts {
     
